@@ -1,0 +1,23 @@
+
+# Unreal Engine temporary files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+.vs/
+*.sln
+*.VC.db
+*.VC.VC.opendb
+
+# Build files
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+
+# OS files
+.DS_Store
+Thumbs.db
